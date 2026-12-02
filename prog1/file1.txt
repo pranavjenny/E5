@@ -1,0 +1,1 @@
+GitLab Experiment 1: To create, add file to staging area and commit 
